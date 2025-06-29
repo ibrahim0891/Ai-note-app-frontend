@@ -25,7 +25,7 @@ const ProtectedRoute = ({ userData, isAuthenticated, isLoading }) => {
                     <TopNav />
                     <Outlet />
 
-                    {/* <BottomNav> </BottomNav> */}
+                    <BottomNav> </BottomNav>
                 </div>
             )}
         </>
